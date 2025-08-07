@@ -1,0 +1,99 @@
+
+  :root {
+    --primary: #1f2937;
+    --accent: #3b82f6;
+    --bg: #f9fafb;
+    --white: #ffffff;
+    --shadow: rgba(0, 0, 0, 0.1);
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  body {
+    background: var(--bg);
+    padding: 40px 20px;
+    color: var(--primary);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+  }
+
+  .money-img {
+    width: 80px;
+    margin-bottom: 10px;
+  }
+
+  .container {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px var(--shadow);
+    max-width: 460px;
+    width: 100%;
+  }
+
+  .currency {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  select, input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+
+  select:focus, input:focus {
+    border-color: var(--accent);
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+  }
+
+  .swap-container {
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  .swap-container button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+
+  .swap-container button:hover {
+    background: #2563eb;
+  }
+
+  .rate {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--primary);
+  }
+
+  @media (max-width: 500px) {
+    .currency {
+      flex-direction: column;
+    }
+  }
+
